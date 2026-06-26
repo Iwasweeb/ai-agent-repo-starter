@@ -1,28 +1,33 @@
-# Summary
+## Summary
 
 - 
 
-# Scope
+## Scope
 
 - 
 
-# Files Changed
+## Files Changed
 
 - 
 
-# Verification
+## Verification
 
 - Command:
 - Result:
 
-# Risks
+## Public-Safety Check
+
+- [ ] This PR does not include secrets, credentials, private source code, client data, or business-sensitive details.
+- [ ] Examples and screenshots use fictional or public-safe data.
+
+## Risks
 
 - 
 
-# Screenshots If UI
+## Screenshots If UI
 
 - 
 
-# Follow-Up Tasks
+## Follow-Up Tasks
 
 - 

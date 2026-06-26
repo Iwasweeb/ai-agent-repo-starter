@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a reproducible problem
+about: Report a reproducible problem in the starter templates or docs
 title: "[Bug] "
 labels: bug
 assignees: ""
@@ -27,7 +27,7 @@ What happens instead?
 ## Environment
 
 - OS:
-- Browser or runtime:
+- Tool or GitHub surface:
 - Version or commit:
 
 ## Possible Cause
@@ -37,3 +37,7 @@ What might be causing the problem?
 ## Suggested Fix
 
 What change might fix it?
+
+## Public-Safety Check
+
+Does this report avoid real secrets, credentials, private project data, and client data?

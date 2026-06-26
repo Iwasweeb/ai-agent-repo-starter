@@ -1,6 +1,6 @@
 # Project Status
 
-Use this copyable template to keep humans and AI agents aligned.
+Use this copyable template to keep humans and AI agents aligned. Keep it factual, compact, and current.
 
 ## Current Objective
 
@@ -9,6 +9,14 @@ Use this copyable template to keep humans and AI agents aligned.
 ## Active Branch
 
 - `[branch-name]`
+
+## Primary Environment
+
+- OS:
+- Shell:
+- Package manager:
+- Local run command:
+- Test command:
 
 ## Completed Work
 
@@ -21,6 +29,10 @@ Use this copyable template to keep humans and AI agents aligned.
 ## Known Issues
 
 - `[Bug, risk, blocker, or unknown]`
+
+## Current Constraints
+
+- `[Private data, deployment, auth, billing, database, or scope boundary]`
 
 ## Next Safe Action
 
@@ -37,3 +49,7 @@ Use this copyable template to keep humans and AI agents aligned.
 | Date | Decision | Rationale |
 | --- | --- | --- |
 | `[YYYY-MM-DD]` | `[decision]` | `[why it was chosen]` |
+
+## Handoff Notes
+
+- `[Short note for the next human or AI session]`

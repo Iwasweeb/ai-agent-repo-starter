@@ -14,13 +14,23 @@ What should be completed?
 
 What does the implementer need to know before starting?
 
-## Acceptance Criteria
+## Allowed Scope
 
-- [ ] 
+- `[allowed file, folder, or workflow]`
 
 ## Out Of Scope
 
-- 
+- `[forbidden file, folder, or workflow]`
+
+## Acceptance Criteria
+
+- [ ] `[expected result]`
+
+## Public-Safety Boundaries
+
+- [ ] Do not include secrets, credentials, private customer data, internal URLs, or production details.
+- [ ] Do not change auth, billing, database, deployment, DNS, or environment variables unless explicitly approved.
+- [ ] Use placeholders or sanitized examples when discussing real workflows.
 
 ## Verification
 

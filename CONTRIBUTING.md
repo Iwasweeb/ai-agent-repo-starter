@@ -15,6 +15,7 @@ Before opening a PR:
 - List the files changed.
 - Include the verification command you ran.
 - Call out any risks or follow-up work.
+- Confirm the change does not include secrets, credentials, private source code, client data, or business-sensitive details.
 
 Small PRs are preferred. A good PR should be easy to review in one sitting.
 
@@ -31,4 +32,4 @@ Open an issue first if the new template changes the scope of the starter kit. De
 - Why the existing templates are not enough.
 - A short example of the proposed format.
 
-New templates should stay framework-agnostic unless there is a strong reason otherwise.
+New templates should stay framework-agnostic unless there is a strong reason otherwise. Examples should use fictional project data only.

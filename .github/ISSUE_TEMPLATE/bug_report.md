@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a reproducible problem
+about: Report a reproducible problem in the toolkit
 title: "[Bug] "
 labels: bug
 assignees: ""
@@ -8,7 +8,7 @@ assignees: ""
 
 ## Problem
 
-What is broken?
+What is broken or confusing?
 
 ## Expected Behavior
 
@@ -20,20 +20,31 @@ What happens instead?
 
 ## Steps To Reproduce
 
-1. 
-2. 
-3. 
+1. `[first step]`
+2. `[second step]`
+3. `[third step]`
+
+## Affected Files
+
+- `[file path]`
 
 ## Environment
 
 - OS:
-- Browser or runtime:
-- Version or commit:
+- Shell or runtime:
+- Browser, editor, or GitHub UI:
 
-## Possible Cause
+## Public-Safety Concern
 
-What might be causing the problem?
+Does this issue involve secrets, credentials, private customer data, internal URLs, or production details?
+
+- [ ] No.
+- [ ] Yes, and the sensitive details have been removed from this public issue.
 
 ## Suggested Fix
 
 What change might fix it?
+
+## Verification Idea
+
+What check would confirm the fix?

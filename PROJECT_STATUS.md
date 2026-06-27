@@ -4,19 +4,22 @@ Use this file as the current-state note for human maintainers and AI agents. Kee
 
 ## Current Objective
 
-- Create and maintain a lightweight public starter kit for AI-assisted repository workflows.
+- Productize the repository into a public-safe open-source toolkit for AI-assisted software project coordination.
 
 ## Active Branch
 
-- `main`
+- `docs/productize-agent-repo-starter`
 
 ## Completed Work
 
 - Initial repository templates created.
+- Product-style README drafted.
+- Public-safe workflow examples, case studies, and expanded templates added.
+- GitHub PR and issue templates strengthened for public-safety and verification reporting.
 
 ## In Progress
 
-- None.
+- Human review before any commit or push.
 
 ## Known Issues
 
@@ -24,7 +27,7 @@ Use this file as the current-state note for human maintainers and AI agents. Kee
 
 ## Next Safe Action
 
-- Review the templates and adjust wording for the target audience before publishing changes.
+- Review the diff locally before any commit or push.
 
 ## Verification History
 
@@ -33,9 +36,13 @@ Use this file as the current-state note for human maintainers and AI agents. Kee
 | 2026-06-18 | `git status` | Passed | Confirmed initial untracked files before commit. |
 | 2026-06-18 | `git diff --check` | Passed | No whitespace errors reported. |
 | 2026-06-18 | `find . -maxdepth 3 -type f \| sort` | Passed | Confirmed requested file tree; output also included default `.git` files. |
+| 2026-06-26 | `git diff --check` | Passed | No whitespace errors reported. |
+| 2026-06-26 | `npx.cmd --yes markdownlint-cli2 "**/*.md"` | Passed | 22 Markdown files linted with 0 errors. |
+| 2026-06-26 | Custom README link and secret-pattern check | Passed | README missing links: 0; secret-like assignment hits: 0; specific private/product term hits: 0. |
 
 ## Decisions Log
 
 | Date | Decision | Rationale |
 | --- | --- | --- |
 | 2026-06-18 | Keep this starter documentation-only. | Avoid dependencies and keep adoption simple. |
+| 2026-06-26 | Keep the productization public-safe and documentation-only. | Match repository purpose while avoiding private source code, credentials, customer data, and production details. |

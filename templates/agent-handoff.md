@@ -1,6 +1,6 @@
 # Agent Handoff
 
-Use this template when handing work from one human or AI agent session to another.
+Use this template when handing work from one human or AI agent session to another. For a more complete version, use `templates/session-handoff.md`.
 
 ## Objective
 
@@ -9,6 +9,7 @@ Use this template when handing work from one human or AI agent session to anothe
 ## Current State
 
 - Branch:
+- Worktree:
 - Last known good commit:
 - Relevant files:
 - Related issue or PR:
@@ -25,6 +26,10 @@ Use this template when handing work from one human or AI agent session to anothe
 
 - `[Constraints, owner decisions, data contracts, or assumptions]`
 
+## Public-Safety Notes
+
+- `[Secrets, credentials, customer data, production details, or private examples that must not be exposed]`
+
 ## Verification Already Run
 
 | Command | Result | Notes |
@@ -34,6 +39,10 @@ Use this template when handing work from one human or AI agent session to anothe
 ## Risks And Unknowns
 
 - `[Anything the next session should not assume]`
+
+## Forbidden Next Steps
+
+- `[Anything that needs human approval before continuing]`
 
 ## Suggested Next Action
 
